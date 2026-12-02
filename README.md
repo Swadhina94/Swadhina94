@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=swadhina94&label=Profile%20views&color=0e75b6&style=flat" alt="swadhina94" /> </p>
 
-- 🌱 I’m currently learning **c,java**
+- 🌱 I’m currently learning **Python**
 
-- 💬 Ask me about **c language**
+- 💬 Ask me about **python**
 
 - 📫 How to reach me **swadhinbehera579@gmail.com**
 
